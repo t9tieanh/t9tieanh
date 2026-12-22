@@ -52,12 +52,13 @@ Software Engineer with experience in the banking domain, building scalable syste
 \begingroup
 \setlist[itemize]{itemsep=1pt,topsep=3pt}
 \section{Work Experience}
-\entry{\company{GEEK Up}{https://geekup.vn/}{geekup.vn}}{06/2025 -- Present}{Product Backend}
+\entry{\company{GEEK Up}{https://geekup.vn/}{geekup.vn}}{10/2025 -- Present}{Product Backend}
 
 \project{Home Finance Marketplace}
 \begin{itemize}
   \item Built the CMS for a B2B2C platform that helps home buyers find properties and get financing. It supplies property data to the backend and mobile apps, and manages partner promotions and advertising that bring in more users.
   \item Built BullMQ background jobs to sync partner listings and media over FTP protocols, batching heavy file ingestion across horizontally scalable workers on Kubernetes.
+  \item Built a background worker that applies batch processing to handle 2 million records, splitting the workload into smaller batches so that large jobs run reliably outside the request flow.
   \item Set up GitLab CI/CD pipelines on the company's internal GitLab to build and deploy automatically to the dev and staging environments.
   \item Worked directly with client stakeholders to clarify requirements and plan releases. Deployed releases to the client's OpenShift/Kubernetes environment through their Jenkins pipelines.
 \end{itemize}
@@ -71,7 +72,7 @@ Software Engineer with experience in the banking domain, building scalable syste
 \end{itemize}
 \divider
 
-\entry{\company{BIT GROUP}{https://bit.com.vn/}{bit.com.vn}}{03/2025 -- 06/2025}{Fullstack Developer Intern}
+\entry{\company{BIT GROUP}{https://bit.com.vn/}{bit.com.vn}}{07/2025 -- 10/2025}{Fullstack Developer Intern}
 \begin{itemize}
   \item Built booking APIs for a sports venue booking platform with Redis caching, Socket.IO real-time updates and OAuth2.
   \item Used Redis distributed locks to prevent race conditions when users book the same slot concurrently.
@@ -106,9 +107,10 @@ Software Engineer with experience in the banking domain, building scalable syste
 \renewcommand{\arraystretch}{1.35}
 \begin{tabularx}{\textwidth}{@{}p{4.2cm}X@{}}
   \textcolor{subtle}{Languages} & Java, TypeScript, JavaScript \\ \arrayrulecolor{divider}\hline
-  \textcolor{subtle}{Backend} & Spring Boot, NestJS, Node.js/Express, Directus, Camunda (BPMN) \\ \hline
-  \textcolor{subtle}{Architecture} & Microservices, gRPC, RabbitMQ, Saga pattern, background jobs (BullMQ), REST \\ \hline
-  \textcolor{subtle}{Databases} & PostgreSQL, MySQL, MongoDB, Redis \\ \hline
+  \textcolor{subtle}{Backend} & Spring Boot, NestJS, Node.js/Express, Directus, Camunda (BPMN), Socket.IO, OAuth2 \\ \hline
+  \textcolor{subtle}{Architecture} & Microservices, hexagonal, event-driven, gRPC, RabbitMQ, Saga, REST \\ \hline
+  \textcolor{subtle}{Background Processing} & BullMQ workers, batch processing \\ \hline
+  \textcolor{subtle}{Databases} & PostgreSQL, MySQL, MongoDB, Redis (caching, distributed locks) \\ \hline
   \textcolor{subtle}{DevOps \& Cloud} & OpenShift/Kubernetes (development), Docker, GitLab CI, GitHub Actions, AWS (EC2, S3, CloudFront), Linux \\ \hline
   \textcolor{subtle}{Quality \& Performance} & Unit and integration testing, logging and monitoring, query optimization, caching \\ \hline
   \textcolor{subtle}{AI} & RAG, chunking strategies, LLM integration \\
